@@ -1,6 +1,6 @@
 // ─── Counter ───
 const subCountEl = document.getElementById("subCount");
-let target = 1500; // ← change to your real goal
+let target = 1600; // ← change to your real goal
 let count = 0; 
 
 const counter = setInterval(() => {
